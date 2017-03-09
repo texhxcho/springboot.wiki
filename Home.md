@@ -5,7 +5,7 @@ java -jar $JAR_FILE
 kill $PID
 
 ## 배포방법
-Spring Boot 는 기존 jar 로 빌드되어 기존 배포방식과 다르다
+Spring Boot 는 기존 jar 로 빌드되어 기존 배포방식과 다르다  
 하지만 기존방식과 동일하게 war 로 빌드해서 배포도 가능하다  
 http://docs.spring.io/spring-boot/docs/current/reference/html/howto-traditional-deployment.html
 
