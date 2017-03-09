@@ -1,7 +1,6 @@
 ## Spring Boot 왜 써야해?
 ### 간편한 설정
 ![](http://cfile23.uf.tistory.com/image/222B784B57EE7E512A430A)
-![](http://cfile23.uf.tistory.com/image/222B784B57EE7E512A430A)
 ### 간단한 배포서버 구축
 - 단독파일로 실행 가능(jar)
 ### 편리한 의존성 관리
