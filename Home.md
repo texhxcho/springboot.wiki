@@ -1,11 +1,14 @@
 ## Spring Boot 왜 써야해?
 ### 간편한 설정
 ![](http://cfile23.uf.tistory.com/image/222B784B57EE7E512A430A)
+
 ### 간단한 배포서버 구축
 - 단독파일로 실행 가능(jar)
+
 ### 편리한 의존성 관리
 - 기존 Spring의 경우 호환 Dependency 확인 필요
 - starter 시리즈의 의존성 버전, 추가의존성 호환성 모두 보장
+
 ### Actuator
 - Application 상태를 실시간으로 확인 가능
 - Context 에 등록된 Bean, 사용중인 Heap 사이즈, 요청한 HTTP 상태 등등
