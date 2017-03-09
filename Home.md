@@ -23,6 +23,11 @@
 ![](http://cfile27.uf.tistory.com/image/2415C25057EE7FE207801E)
 ![](http://cfile22.uf.tistory.com/image/27474A4957EE800E2B5806)
 
+### SpringBootApplicatin
+~~~~
+@SpringBootApplication = @Configuration + @EnableAutoConfiguration + @ComponentScan
+~~~~
+
 ## 프로젝트 생성
 start.spring.io 에서 소스를 zip 파일로 생성하여 다운로드
 
