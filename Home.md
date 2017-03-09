@@ -1,6 +1,14 @@
 ## Spring Boot 왜 써야해?
 ### 간편한 설정
+- 반복적인 설정해야 하는 Config 정보들은 이미 대부분 정해져 있고 프로젝트 생성마다 동일하게 사용하고 있음
+- 이러한 점을 착안하여 프로젝트 성격에 따라 사용되는 기술 패턴을 규격화 하여 미리 설정된 Config 코드를 Maven 으로 제공
+- 그래서? 어떤 방식으로? spring-boot-starter 프레임웍 레벨
 ![](http://cfile23.uf.tistory.com/image/222B784B57EE7E512A430A)
+
+### Spring-boot-starter 3가지 구성
+- spring-boot-starter-parent
+- spring-boot-starter
+- spring-boot-starter-xxx
 
 ### 간단한 배포서버 구축
 - 단독파일로 실행 가능(jar)
@@ -14,6 +22,9 @@
 - Context 에 등록된 Bean, 사용중인 Heap 사이즈, 요청한 HTTP 상태 등등
 ![](http://cfile27.uf.tistory.com/image/2415C25057EE7FE207801E)
 ![](http://cfile22.uf.tistory.com/image/27474A4957EE800E2B5806)
+
+## 프로젝트 생성
+start.spring.io 에서 소스를 zip 파일로 생성하여 다운로드
 
 ## Spring Boot 실행
 java -jar $JAR_FILE
