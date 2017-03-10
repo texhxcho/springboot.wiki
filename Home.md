@@ -69,5 +69,9 @@ java Dspring.profiles.active=prod -jar spring-server-1.0.0.jar
 Centos7 이상에서는 systemd 를 이용하여 service 를 손쉽게 등록하여 stop/start 할수 있다.
 - []TODO
 
+## 모니터링
+https://github.com/codecentric/spring-boot-admin
+
+
 * 참조 : http://heowc.tistory.com/38, http://jojoldu.tistory.com/43
 * Spring Boot 에 대해서 : https://es.slideshare.net/heungrae_kim/spring-boot-docker-msa
