@@ -42,7 +42,18 @@ Spring Boot 는 기존 jar 로 빌드되어 기존 배포방식과 다르다
 하지만 기존방식과 동일하게 war 로 빌드해서 배포도 가능하다  
 http://docs.spring.io/spring-boot/docs/current/reference/html/howto-traditional-deployment.html
 
-### properties 구분
+### Jenkins 빌드시
+Post Steps > Execute Shell 에 아래와 같이 설정
+~~~~
+echo "mvn spring-boot:run" | at now + 1 minutes
+~~~~
+이때 다음과 같은 오류가 발생하면, 권한설정을 추가하면 해결됨
+~~~~
+cannot set egid: Operation not permitted+
+sudo chmod u+s /usr/bin/at
+~~~~
+
+### 배포시 properties Profile 설정
 ~~~~
 application-{custom}.properties
 
