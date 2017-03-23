@@ -70,8 +70,48 @@ Centos7 이상에서는 systemd 를 이용하여 service 를 손쉽게 등록하
 - []TODO
 
 ## 모니터링
-https://github.com/codecentric/spring-boot-admin
+
+### 모니터링용 별도 서버 셋팅
+- pom.xml 에 dependency 추가
+~~~~
+<dependency>
+    <groupId>de.codecentric</groupId>
+    <artifactId>spring-boot-admin-server</artifactId>
+    <version>1.4.6</version>
+</dependency>
+<dependency>
+    <groupId>de.codecentric</groupId>
+    <artifactId>spring-boot-admin-server-ui</artifactId>
+    <version>1.4.6</version>
+</dependency>
+~~~~
+- adding @EnableAdminServer
+~~~~
+@Configuration
+@EnableAutoConfiguration
+@EnableAdminServer
+public class SpringBootAdminApplication {
+    public static void main(String[] args) {
+        SpringApplication.run(SpringBootAdminApplication.class, args);
+    }
+}
+~~~~ 
+
+### 모니터링 대상이 되는 서버 셋팅
+- pom.xml 에 dependency 추가
+~~~~
+<dependency>
+    <groupId>de.codecentric</groupId>
+    <artifactId>spring-boot-admin-starter-client</artifactId>
+    <version>1.4.6</version>
+</dependency>
+~~~~
+- 모니터링 서버로 trigger 설정 추가, application.yml
+~~~~
+spring.boot.admin.url: http://localhost:8080
+~~~~
 
 
 * 참조 : http://heowc.tistory.com/38, http://jojoldu.tistory.com/43
 * Spring Boot 에 대해서 : https://es.slideshare.net/heungrae_kim/spring-boot-docker-msa
+* Spring Boot 모니터링 : https://github.com/codecentric/spring-boot-admin
