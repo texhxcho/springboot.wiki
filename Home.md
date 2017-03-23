@@ -107,8 +107,10 @@ public class SpringBootAdminApplication {
 </dependency>
 ~~~~
 - 모니터링 서버로 trigger 설정 추가, application.yml
+- security 설정을 false 로 해야 우선 모니터링이 가능함
 ~~~~
 spring.boot.admin.url: http://localhost:8080
+management.security.enabled: false
 ~~~~
 
 
