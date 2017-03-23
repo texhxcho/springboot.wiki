@@ -113,6 +113,22 @@ spring.boot.admin.url: http://localhost:8080
 management.security.enabled: false
 ~~~~
 
+- pom.xml 에 로그 설정도 추가
+~~~~
+<dependency>
+    <groupId>org.jolokia</groupId>
+    <artifactId>jolokia-core</artifactId>
+</dependency>
+~~~~
+- resources 디렉토리에 logback-spring.xml 파일 추가
+~~~~
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+  <include resource="org/springframework/boot/logging/logback/base.xml"/>
+  <jmxConfigurator/>
+</configuration>
+~~~~
+
 
 * 참조 : http://heowc.tistory.com/38, http://jojoldu.tistory.com/43
 * Spring Boot 에 대해서 : https://es.slideshare.net/heungrae_kim/spring-boot-docker-msa
