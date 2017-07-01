@@ -2,7 +2,7 @@
 
 참조문서 : https://docs.spring.io/spring-boot/docs/current/reference/html/howto-traditional-deployment.html
 
-## @SpringBootApplication 구현시 SpringBootServletInitializer 를 상속받는다.
+## 1. @SpringBootApplication 구현시 SpringBootServletInitializer 를 상속받는다.
 ~~~
 @SpringBootApplication
 public class Application extends SpringBootServletInitializer {
@@ -18,7 +18,7 @@ public class Application extends SpringBootServletInitializer {
 }
 ~~~
 
-## pom.xml 에 packaging 설정 및 embeded tomcat provided 설정
+## 2. pom.xml 에 packaging 설정 및 embeded tomcat provided 설정
 ~~~
 <packaging>war</packaging>
 
@@ -29,7 +29,7 @@ public class Application extends SpringBootServletInitializer {
     </dependency>
 ~~~
 
-그럼 끝 ㅋㅋㅋㅋ
+# 그럼 끝 ㅋㅋㅋㅋ
 
 
 
