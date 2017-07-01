@@ -1,6 +1,14 @@
 # tomcat 배포 설정
 
-## tomcat/conf/server.xml
+
+
+
+
+
+
+
+
+--- tomcat/conf/server.xml---
 ~~~
     <Engine name="Catalina" defaultHost="localhost">
 ~~~
